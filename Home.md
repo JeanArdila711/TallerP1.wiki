@@ -1,3 +1,3 @@
 # Página principal con el nombre del estudiante
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/5bdd4375-b3fa-46a4-a82f-97c37b066802" />
+<img width="1500" height="1200" alt="image" src="https://github.com/user-attachments/assets/cc7b0dd7-3904-47e7-ba26-0fcf3b0e6c89" />
