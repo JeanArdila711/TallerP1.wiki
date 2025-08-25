@@ -10,5 +10,5 @@
 <img width="1822" height="1742" alt="image" src="https://github.com/user-attachments/assets/b13b194b-4bc7-4d31-874d-059be2d78f73" />
 
 ---
-# Captura de las gráficas
+## Captura de las gráficas
 <img width="1736" height="1012" alt="image" src="https://github.com/user-attachments/assets/1e689453-5e50-48ab-b47e-fb246129defc" />
